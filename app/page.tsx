@@ -54,11 +54,7 @@ export default function ChaSecaBarrigaLanding() {
         <div className="container mx-auto px-4 py-3 flex items-center justify-between">
           {/* Desktop Logo */}
           <div className="hidden md:flex items-center">
-            <img
-              src="/Logo dourada.png"
-              alt="Logo Instituto RB"
-              className="w-12 h-12 object-contain"
-            />
+            <img src="/Logo dourada.png" alt="Logo Instituto RB" className="w-12 h-12 object-contain" />
             <span className="ml-2 text-[#3A3534] font-semibold">Instituto RB</span>
           </div>
 
@@ -106,11 +102,7 @@ export default function ChaSecaBarrigaLanding() {
             <div className="absolute top-full left-0 right-0 bg-white shadow-lg md:hidden">
               {/* Mobile Logo */}
               <div className="flex items-center justify-center py-4 border-b">
-                <img
-                  src="/Logo dourada.png"
-                  alt="Logo Instituto RB"
-                  className="w-10 h-10 object-contain"
-                />
+                <img src="/Logo dourada.png" alt="Logo Instituto RB" className="w-10 h-10 object-contain" />
                 <span className="ml-2 text-[#3A3534] font-semibold">Instituto RB</span>
               </div>
               <nav className="flex flex-col p-4 space-y-3">
@@ -145,7 +137,7 @@ export default function ChaSecaBarrigaLanding() {
                   Oferta
                 </button>
                 <Button
-                  onClick={() => window.open("#", "_blank")}
+                  onClick={() => window.open("https://institutorb2.lojavirtualnuvem.com.br/produtos/protocolo-seca-barriga/", "_blank")}
                   className="bg-[#924A36] hover:bg-[#C2A662] text-white px-4 py-2 text-sm font-semibold uppercase rounded-lg transition-all duration-300 mt-4"
                 >
                   Quero meu agora
@@ -163,32 +155,24 @@ export default function ChaSecaBarrigaLanding() {
             <div className="text-center md:text-left">
               {/* Mobile Logo Above Title */}
               <div className="md:hidden flex items-center justify-center mb-6">
-                <img
-                  src="/Logo dourada.png"
-                  alt="Logo Instituto RB"
-                  className="w-16 h-16 object-contain"
-                />
+                <img src="/Logo dourada.png" alt="Logo Instituto RB" className="w-16 h-16 object-contain" />
                 <span className="ml-3 text-[#3A3534] font-semibold text-lg">Instituto RB</span>
               </div>
-
               <div className="inline-flex items-center bg-[#C2A662] text-white px-4 py-2 rounded-full mb-6">
                 <Star className="w-4 h-4 mr-2" />
                 <span className="text-sm font-semibold uppercase">Exclusivo Instituto RB</span>
               </div>
-
               <h1 className="text-4xl md:text-5xl font-bold text-[#3A3534] mb-4 leading-tight">Chá Seca Barriga</h1>
               <p className="text-xl text-[#3A3534] mb-8 leading-relaxed">
                 O segredo natural para acelerar seu metabolismo e conquistar a barriga dos seus sonhos
               </p>
-
               <Button
                 className="bg-[#924A36] hover:bg-[#C2A662] text-white px-8 py-4 text-lg font-semibold uppercase rounded-lg transition-all duration-300 transform hover:scale-105"
-                onClick={() => scrollToSection("oferta")}
+                onClick={() => window.open("https://institutorb2.lojavirtualnuvem.com.br/produtos/protocolo-seca-barriga/", "_blank")}
               >
                 QUERO O MEU AGORA
               </Button>
             </div>
-
             <div className="relative">
               <div className="relative">
                 <img
@@ -210,7 +194,6 @@ export default function ChaSecaBarrigaLanding() {
               ✨ Por que o Chá Seca Barriga funciona?
             </h2>
           </div>
-
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
             <Card className="bg-white border-2 border-[#E4D5C6] hover:border-[#C2A662] transition-colors p-6 text-center">
               <CardContent className="p-0">
@@ -220,7 +203,6 @@ export default function ChaSecaBarrigaLanding() {
                 </p>
               </CardContent>
             </Card>
-
             <Card className="bg-white border-2 border-[#E4D5C6] hover:border-[#C2A662] transition-colors p-6 text-center">
               <CardContent className="p-0">
                 <div className="text-5xl mb-4">💧</div>
@@ -229,7 +211,6 @@ export default function ChaSecaBarrigaLanding() {
                 </p>
               </CardContent>
             </Card>
-
             <Card className="bg-white border-2 border-[#E4D5C6] hover:border-[#C2A662] transition-colors p-6 text-center">
               <CardContent className="p-0">
                 <div className="text-5xl mb-4">🌱</div>
@@ -238,17 +219,14 @@ export default function ChaSecaBarrigaLanding() {
                 </p>
               </CardContent>
             </Card>
-
             <Card className="bg-white border-2 border-[#E4D5C6] hover:border-[#C2A662] transition-colors p-6 text-center md:col-span-2 lg:col-span-1">
               <CardContent className="p-0">
                 <div className="text-5xl mb-4">🩸</div>
                 <p className="text-[#3A3534] text-sm leading-relaxed">
-                  <strong>Auxilia no controle da glicemia:</strong> favorecendo mais energia e menos compulsão por
-                  doces.
+                  <strong>Auxilia no controle da glicemia:</strong> favorecendo mais energia e menos compulsão por doces.
                 </p>
               </CardContent>
             </Card>
-
             <Card className="bg-white border-2 border-[#E4D5C6] hover:border-[#C2A662] transition-colors p-6 text-center md:col-span-2 lg:col-span-2">
               <CardContent className="p-0">
                 <div className="text-5xl mb-4">⚡</div>
@@ -258,7 +236,6 @@ export default function ChaSecaBarrigaLanding() {
               </CardContent>
             </Card>
           </div>
-
           <div className="text-center mt-12">
             <Button
               className="bg-[#C2A662] hover:bg-[#924A36] text-black hover:text-white px-8 py-3 font-semibold uppercase rounded-lg transition-all duration-300"
@@ -284,11 +261,7 @@ export default function ChaSecaBarrigaLanding() {
             </div>
             <div className="relative">
               <div className="border-4 border-[#C2A662] rounded-lg overflow-hidden">
-                <img
-                  src="/fotoraquel1.jpeg"
-                  alt="Equipe do Instituto RB"
-                  className="w-full h-full object-cover"
-                />
+                <img src="/fotoraquel1.jpeg" alt="Equipe do Instituto RB" className="w-full h-full object-cover" />
               </div>
             </div>
           </div>
@@ -304,29 +277,22 @@ export default function ChaSecaBarrigaLanding() {
           }}
         />
         <div className="absolute inset-0 bg-black/40" />
-
         <div className="container mx-auto max-w-4xl relative z-10">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">💬 O que nossos clientes dizem</h2>
             <p className="text-lg text-white opacity-90">Resultados reais de pessoas reais</p>
           </div>
-
           <div className="bg-white/20 rounded-2xl p-6 max-w-2xl mx-auto min-h-[500px] relative overflow-hidden shadow-xl">
             {/* WhatsApp Header */}
             <div className="bg-[#075E54] text-white p-4 rounded-t-2xl -mx-6 -mt-6 mb-6 flex items-center shadow-lg">
               <div className="w-12 h-12 bg-[#C2A662] rounded-full flex items-center justify-center mr-3 shadow-md">
-                <img
-                  src="/Logo dourada.png"
-                  alt="Logo Instituto RB"
-                  className="w-10 h-10 object-contain"
-                />
+                <img src="/Logo dourada.png" alt="Logo Instituto RB" className="w-10 h-10 object-contain" />
               </div>
               <div>
                 <div className="font-semibold text-lg">Instituto RB</div>
                 <div className="text-xs opacity-75">Depoimentos dos clientes</div>
               </div>
             </div>
-
             {/* Chat Messages */}
             <div className="space-y-6 pb-4">
               {/* First testimonial - Green bubble (sent) */}
@@ -352,7 +318,6 @@ export default function ChaSecaBarrigaLanding() {
                   </div>
                 </div>
               </div>
-
               {/* Second testimonial - Gray bubble (received) */}
               <div
                 className="flex justify-start transform transition-all duration-1000 ease-out"
@@ -376,13 +341,10 @@ export default function ChaSecaBarrigaLanding() {
                   </div>
                 </div>
               </div>
-
               {/* Typing indicator */}
               <div
                 className={`flex justify-start transition-all duration-500 ${
-                  currentTestimonial === testimonials.length - 1
-                    ? "opacity-0 translate-y-4"
-                    : "opacity-100 translate-y-0"
+                  currentTestimonial === testimonials.length - 1 ? "opacity-0 translate-y-4" : "opacity-100 translate-y-0"
                 }`}
               >
                 <div className="bg-white rounded-2xl rounded-bl-md p-3 shadow-md relative">
@@ -413,7 +375,6 @@ export default function ChaSecaBarrigaLanding() {
             <p className="text-xl mb-2">🔥 ÚLTIMAS UNIDADES DISPONÍVEIS 🔥</p>
             <p className="text-lg opacity-90">Aproveite o desconto exclusivo por tempo limitado</p>
           </div>
-
           <div className="bg-white/20 rounded-lg p-8 text-white border-2 border-[#C2A662] mb-12 max-w-2xl mx-auto">
             <div className="space-y-4 text-lg">
               <div className="flex items-center justify-center">
@@ -430,10 +391,9 @@ export default function ChaSecaBarrigaLanding() {
               </div>
             </div>
           </div>
-
           <Button
             className="bg-white text-[#924A36] hover:bg-[#E4D5C6] border-2 border-[#C2A662] px-6 md:px-12 py-3 md:py-4 text-base md:text-xl font-bold uppercase rounded-lg transition-all duration-300 transform hover:scale-105 w-full max-w-sm md:max-w-none md:w-auto"
-            onClick={() => window.open("#", "_blank")}
+            onClick={() => window.open("https://institutorb2.lojavirtualnuvem.com.br/produtos/protocolo-seca-barriga/", "_blank")}
           >
             GARANTIR MINHA OFERTA AGORA
           </Button>
@@ -450,16 +410,14 @@ export default function ChaSecaBarrigaLanding() {
               className="w-full max-w-2xl mx-auto rounded-lg shadow-lg mb-8"
             />
           </div>
-
           <h2 className="text-3xl md:text-4xl font-bold text-[#3A3534] mb-6">Comece hoje sua transformação</h2>
           <p className="text-xl text-[#9B9088] mb-8 leading-relaxed">
             Não deixe mais um dia passar sem dar o primeiro passo rumo ao corpo que você sempre sonhou. O Chá Seca
             Barriga está aqui para te ajudar nessa jornada.
           </p>
-
           <Button
             className="bg-[#924A36] hover:bg-[#C2A662] text-white px-6 md:px-12 py-3 md:py-4 text-base md:text-xl font-bold uppercase rounded-lg transition-all duration-300 transform hover:scale-105 w-full max-w-sm md:max-w-none md:w-auto"
-            onClick={() => window.open("#", "_blank")}
+            onClick={() => window.open("https://institutorb2.lojavirtualnuvem.com.br/produtos/protocolo-seca-barriga/", "_blank")}
           >
             COMEÇAR MINHA TRANSFORMAÇÃO
           </Button>
@@ -471,14 +429,9 @@ export default function ChaSecaBarrigaLanding() {
         <div className="container mx-auto max-w-6xl">
           <div className="flex flex-col md:flex-row items-center justify-between">
             <div className="flex items-center mb-4 md:mb-0">
-              <img
-                src="/Logo dourada.png"
-                alt="Logo Instituto RB"
-                className="w-8 h-8 object-contain mr-2"
-              />
+              <img src="/Logo dourada.png" alt="Logo Instituto RB" className="w-8 h-8 object-contain mr-2" />
               <span className="text-[#3A3534] text-sm">Instituto RB</span>
             </div>
-
             <div className="flex items-center space-x-6 mb-4 md:mb-0">
               <button
                 onClick={() => window.open("https://wa.me/5511915862536", "_blank")}
@@ -488,14 +441,15 @@ export default function ChaSecaBarrigaLanding() {
                 <span className="text-sm font-medium">WhatsApp</span>
               </button>
               <button
-                onClick={() => window.open("https://www.instagram.com/nutri.raquelbasso?igsh=MW4yM3EybTk1MjNnNw==", "_blank")}
+                onClick={() =>
+                  window.open("https://www.instagram.com/nutri.raquelbasso?igsh=MW4yM3EybTk1MjNnNw==", "_blank")
+                }
                 className="flex items-center space-x-2 text-[#3A3534] hover:text-[#924A36] transition-colors p-2 rounded-lg hover:bg-white/50"
               >
                 <Instagram size={24} />
                 <span className="text-sm font-medium">Instagram</span>
               </button>
             </div>
-
             <div className="text-center md:text-right">
               <p className="text-xs text-[#9B9088]">Desenvolvido por PMA.TI</p>
             </div>
