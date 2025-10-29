@@ -137,7 +137,7 @@ export default function ChaSecaBarrigaLanding() {
                   Oferta
                 </button>
                 <Button
-                  onClick={() => window.open("https://institutorb2.lojavirtualnuvem.com.br/produtos/protocolo-seca-barriga/", "_blank")}
+                  onClick={() => window.open("https://institutorb2.lojavirtualnuvem.com.br/produtos/cha-seca-barriga/", "_blank")}
                   className="bg-[#924A36] hover:bg-[#C2A662] text-white px-4 py-2 text-sm font-semibold uppercase rounded-lg transition-all duration-300 mt-4"
                 >
                   Quero meu agora
@@ -168,7 +168,7 @@ export default function ChaSecaBarrigaLanding() {
               </p>
               <Button
                 className="bg-[#924A36] hover:bg-[#C2A662] text-white px-8 py-4 text-lg font-semibold uppercase rounded-lg transition-all duration-300 transform hover:scale-105"
-                onClick={() => window.open("https://institutorb2.lojavirtualnuvem.com.br/produtos/protocolo-seca-barriga/", "_blank")}
+                onClick={() => window.open("https://institutorb2.lojavirtualnuvem.com.br/produtos/cha-seca-barriga/", "_blank")}
               >
                 QUERO O MEU AGORA
               </Button>
@@ -393,7 +393,7 @@ export default function ChaSecaBarrigaLanding() {
           </div>
           <Button
             className="bg-white text-[#924A36] hover:bg-[#E4D5C6] border-2 border-[#C2A662] px-6 md:px-12 py-3 md:py-4 text-base md:text-xl font-bold uppercase rounded-lg transition-all duration-300 transform hover:scale-105 w-full max-w-sm md:max-w-none md:w-auto"
-            onClick={() => window.open("https://institutorb2.lojavirtualnuvem.com.br/produtos/protocolo-seca-barriga/", "_blank")}
+            onClick={() => window.open("https://institutorb2.lojavirtualnuvem.com.br/produtos/cha-seca-barriga/", "_blank")}
           >
             GARANTIR MINHA OFERTA AGORA
           </Button>
@@ -417,7 +417,7 @@ export default function ChaSecaBarrigaLanding() {
           </p>
           <Button
             className="bg-[#924A36] hover:bg-[#C2A662] text-white px-6 md:px-12 py-3 md:py-4 text-base md:text-xl font-bold uppercase rounded-lg transition-all duration-300 transform hover:scale-105 w-full max-w-sm md:max-w-none md:w-auto"
-            onClick={() => window.open("https://institutorb2.lojavirtualnuvem.com.br/produtos/protocolo-seca-barriga/", "_blank")}
+            onClick={() => window.open("https://institutorb2.lojavirtualnuvem.com.br/produtos/cha-seca-barriga/", "_blank")}
           >
             COMEÇAR MINHA TRANSFORMAÇÃO
           </Button>
